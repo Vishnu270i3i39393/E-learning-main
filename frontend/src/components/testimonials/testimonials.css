@@ -1,0 +1,63 @@
+.testimonials {
+  padding: 6rem 1rem;
+  background: #020617;
+  text-align: center;
+}
+
+.testimonials h2 {
+  font-size: 2.4rem;
+  color: #f8fafc;
+  margin-bottom: 2rem;
+  letter-spacing: 0.03em;
+}
+
+.testmonials-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.testimonial-card {
+  background: rgba(15, 23, 42, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 30px 80px rgba(2, 6, 23, 0.32);
+  padding: 2rem;
+  border-radius: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 320px;
+}
+
+.student-image img {
+  width: 96px;
+  height: 96px;
+  border-radius: 9999px;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  border: 2px solid rgba(56, 189, 248, 0.35);
+}
+
+.message {
+  font-size: 1rem;
+  color: #cbd5e1;
+  margin-bottom: 1.5rem;
+  line-height: 1.8;
+}
+
+.info {
+  text-align: center;
+}
+
+.name {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #38bdf8;
+  margin-bottom: 0.35rem;
+}
+
+.position {
+  font-size: 0.95rem;
+  color: #94a3b8;
+}

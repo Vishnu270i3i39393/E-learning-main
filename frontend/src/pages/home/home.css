@@ -1,0 +1,60 @@
+.home {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem 1rem;
+  background: radial-gradient(circle at top, rgba(56, 189, 248, 0.12), transparent 30%), linear-gradient(180deg, rgba(14, 165, 233, 0.08), transparent 60%), #020617;
+}
+
+.home-content {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 3.5rem 2rem;
+  background: rgba(15, 23, 42, 0.87);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 2rem;
+  box-shadow: 0 40px 80px rgba(2, 6, 23, 0.32);
+}
+
+.home-content h1 {
+  font-size: 3.5rem;
+  color: #f8fafc;
+  margin-bottom: 1rem;
+  line-height: 1.05;
+}
+
+.home-content p {
+  font-size: 1.25rem;
+  color: #cbd5e1;
+  margin-bottom: 2rem;
+}
+
+.home-content button {
+  padding: 1rem 2rem;
+  background: linear-gradient(135deg, #22d3ee 0%, #0ea5e9 100%);
+  border: none;
+  border-radius: 999px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 20px 45px rgba(14, 165, 233, 0.2);
+}
+
+.home-content button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 26px 60px rgba(14, 165, 233, 0.28);
+}
+
+@media (max-width: 768px) {
+  .home-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .home-content {
+    padding: 2.5rem 1.5rem;
+  }
+}
+

@@ -1,0 +1,36 @@
+.course-study-page {
+  padding: 50px 0;
+  background: radial-gradient(circle at top, rgba(56, 189, 248, 0.08), transparent 28%), #020617;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 80vh;
+}
+
+.course-study-page h2 {
+  font-size: 2rem;
+  color: #e2e8f0;
+  text-align: center;
+}
+
+.course-study-page h4 {
+  font-size: 1.4rem;
+  color: #e2e8f0;
+  text-align: center;
+}
+
+.course-study-page h5 {
+  font-size: 1.2rem;
+  color: #e2e8f0;
+  text-align: center;
+}
+
+.course-study-page a {
+  text-decoration: none;
+  background: linear-gradient(135deg, #22d3ee 0%, #0ea5e9 100%);
+  color: white;
+  padding: 0.85rem 1.25rem;
+  border-radius: 999px;
+  display: inline-block;
+  margin-top: 1rem;
+}
