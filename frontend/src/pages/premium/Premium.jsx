@@ -81,6 +81,7 @@ const Premium = () => {
       const razorpay = new window.Razorpay(options);
       razorpay.open();
     } catch (error) {
+      console.error("Premium checkout error:", error);
       toast.error("Failed to initiate premium checkout");
     }
   };
@@ -148,6 +149,7 @@ const Premium = () => {
       const razorpay = new window.Razorpay(options);
       razorpay.open();
     } catch (error) {
+      console.error("Buy premium course error:", error);
       toast.error("Failed to initiate payment");
     }
   };
